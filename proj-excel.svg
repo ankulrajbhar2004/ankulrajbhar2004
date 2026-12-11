@@ -1,0 +1,30 @@
+<svg width="440" height="185" viewBox="0 0 440 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="432" height="177" rx="14" fill="#091121" stroke="#1e2d4a" stroke-width="1.5"/>
+  <rect x="4" y="4" width="432" height="5" rx="2.5" fill="#ffc94a">
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Category Pill -->
+  <rect x="22" y="22" width="154" height="22" rx="11" fill="#0f1b33" stroke="#ffc94a" stroke-opacity="0.6"/>
+  <circle cx="34" cy="33" r="3.2" fill="#ffc94a">
+    <animate attributeName="r" values="2.5;4.5;2.5" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="104" y="37" text-anchor="middle" font-family="'Segoe UI', Sans-Serif" font-size="10" font-weight="700" fill="#ffc94a" letter-spacing="0.8">SPREADSHEET ANALYTICS</text>
+
+  <!-- Animated Arrow icon -->
+  <text x="412" y="38" text-anchor="end" font-family="'Segoe UI', Sans-Serif" font-size="16" font-weight="700" fill="#ffc94a">
+    ↗
+    <animateTransform attributeName="transform" type="translate" values="0,0; 2,-2; 0,0" dur="2s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Project Title -->
+  <text x="22" y="72" font-family="'Segoe UI', Sans-Serif" font-size="19" font-weight="800" fill="#ffffff">Excel-Analyzer-Project</text>
+
+  <!-- Description -->
+  <text x="22" y="98" font-family="'Segoe UI', Sans-Serif" font-size="12.5" fill="#9fb0c7">Structured Excel analytics workflow featuring data cleaning,</text>
+  <text x="22" y="117" font-family="'Segoe UI', Sans-Serif" font-size="12.5" fill="#9fb0c7">automated formulas, summaries, and analytical reporting.</text>
+
+  <!-- Stack Footer -->
+  <line x1="22" y1="138" x2="418" y2="138" stroke="#182640" stroke-width="1"/>
+  <text x="22" y="160" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" fill="#ffc94a">Microsoft Excel • Data Analysis • Reporting</text>
+</svg>

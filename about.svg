@@ -1,0 +1,61 @@
+<svg width="900" height="238" viewBox="0 0 900 238" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="6" width="880" height="226" rx="14" fill="#09101f" stroke="#1e2d4a" stroke-width="1.5"/>
+  
+  <text x="36" y="42" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18.5" font-weight="700" fill="#ffc94a">The person behind the data</text>
+  
+  <text x="36" y="72" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" fill="#cbd5e1">
+    Hey, I'm <tspan fill="#ffffff" font-weight="700">Ankul Rajbhar</tspan>, a BCA graduate currently specializing in
+  </text>
+  <text x="36" y="94" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" fill="#cbd5e1">
+    <tspan fill="#43e0d2" font-weight="600">Data Science</tspan> at <tspan fill="#ffffff" font-weight="600">Red &amp; White Institute</tspan>. I love transforming raw datasets
+  </text>
+  <text x="36" y="116" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" fill="#cbd5e1">
+    into clean exploratory analyses, structured logic, and interactive visual stories.
+  </text>
+  <text x="36" y="144" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" fill="#cbd5e1">
+    From building Python automation utilities and OOP systems to analyzing
+  </text>
+  <text x="36" y="166" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" fill="#cbd5e1">
+    real-world datasets with Pandas, NumPy, and Excel, I am focused on sharpening
+  </text>
+  <text x="36" y="188" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" fill="#cbd5e1">
+    my analytical thinking and end-to-end data science workflow every day.
+  </text>
+
+  <text x="36" y="215" font-family="'Courier New', monospace" font-size="12" font-weight="700" fill="#6fb7ff">
+    Curiosity is the interface. Data is the language. Insight is the output._
+    <animate attributeName="opacity" values="1;0.6;1" dur="2.4s" repeatCount="indefinite"/>
+  </text>
+
+  <line x1="575" y1="24" x2="575" y2="214" stroke="#1e2d4a" stroke-width="1.2"/>
+
+  <g transform="translate(598, 26)">
+    <rect x="0" y="0" width="268" height="41" rx="8" fill="#0e182d" stroke="#1f3152"/>
+    <rect x="0" y="0" width="4" height="41" rx="2" fill="#43e0d2">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.1s" repeatCount="indefinite"/>
+    </rect>
+    <text x="14" y="16" font-family="'Segoe UI', Sans-Serif" font-size="10" font-weight="700" fill="#43e0d2">CURRENT TRACK</text>
+    <text x="14" y="33" font-family="'Segoe UI', Sans-Serif" font-size="12.5" font-weight="600" fill="#ffffff">Data Science Specialization</text>
+
+    <rect x="0" y="49" width="268" height="41" rx="8" fill="#0e182d" stroke="#1f3152"/>
+    <rect x="0" y="49" width="4" height="41" rx="2" fill="#ffc94a">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="14" y="65" font-family="'Segoe UI', Sans-Serif" font-size="10" font-weight="700" fill="#ffc94a">INSTITUTE</text>
+    <text x="14" y="82" font-family="'Segoe UI', Sans-Serif" font-size="12.5" font-weight="600" fill="#ffffff">Red &amp; White Institute</text>
+
+    <rect x="0" y="98" width="268" height="41" rx="8" fill="#0e182d" stroke="#1f3152"/>
+    <rect x="0" y="98" width="4" height="41" rx="2" fill="#6fb7ff">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="14" y="114" font-family="'Segoe UI', Sans-Serif" font-size="10" font-weight="700" fill="#6fb7ff">EDUCATION</text>
+    <text x="14" y="131" font-family="'Segoe UI', Sans-Serif" font-size="12.5" font-weight="600" fill="#ffffff">Bachelor of Computer Applications (BCA)</text>
+
+    <rect x="0" y="147" width="268" height="41" rx="8" fill="#0e182d" stroke="#1f3152"/>
+    <rect x="0" y="147" width="4" height="41" rx="2" fill="#a78bfa">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/>
+    </rect>
+    <text x="14" y="163" font-family="'Segoe UI', Sans-Serif" font-size="10" font-weight="700" fill="#a78bfa">CORE FOCUS</text>
+    <text x="14" y="180" font-family="'Segoe UI', Sans-Serif" font-size="12.5" font-weight="600" fill="#ffffff">EDA, Statistics, Python &amp; SQL</text>
+  </g>
+</svg>

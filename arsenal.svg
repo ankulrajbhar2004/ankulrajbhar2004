@@ -1,0 +1,107 @@
+<svg width="900" height="262" viewBox="0 0 900 262" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1 -->
+  <rect x="10" y="8" width="430" height="115" rx="12" fill="#09101f" stroke="#43e0d2" stroke-opacity="0.35" stroke-width="1.4">
+    <animate attributeName="stroke-opacity" values="0.25;0.75;0.25" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="30" cy="27" r="5" fill="#43e0d2">
+    <animate attributeName="r" values="4;6;4" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="32" font-family="'Segoe UI', Sans-Serif" font-size="14" font-weight="700" fill="#ffffff">Python &amp; Data Science Libraries</text>
+  <g font-family="'Segoe UI', Sans-Serif" font-size="12" font-weight="600">
+    <rect x="26" y="48" width="72" height="26" rx="6" fill="#10203a" stroke="#43e0d2" stroke-opacity="0.55"/>
+    <text x="62" y="65" text-anchor="middle" fill="#43e0d2">Python</text>
+
+    <rect x="106" y="48" width="76" height="26" rx="6" fill="#10203a" stroke="#43e0d2" stroke-opacity="0.55"/>
+    <text x="144" y="65" text-anchor="middle" fill="#e6edf3">Pandas</text>
+
+    <rect x="190" y="48" width="76" height="26" rx="6" fill="#10203a" stroke="#43e0d2" stroke-opacity="0.55"/>
+    <text x="228" y="65" text-anchor="middle" fill="#e6edf3">NumPy</text>
+
+    <rect x="274" y="48" width="90" height="26" rx="6" fill="#10203a" stroke="#43e0d2" stroke-opacity="0.55"/>
+    <text x="319" y="65" text-anchor="middle" fill="#e6edf3">Matplotlib</text>
+
+    <rect x="26" y="82" width="84" height="26" rx="6" fill="#10203a" stroke="#43e0d2" stroke-opacity="0.55"/>
+    <text x="68" y="99" text-anchor="middle" fill="#e6edf3">Seaborn</text>
+
+    <rect x="118" y="82" width="136" height="26" rx="6" fill="#10203a" stroke="#43e0d2" stroke-opacity="0.55"/>
+    <text x="186" y="99" text-anchor="middle" fill="#e6edf3">EDA &amp; Data Cleaning</text>
+
+    <rect x="262" y="82" width="128" height="26" rx="6" fill="#10203a" stroke="#43e0d2" stroke-opacity="0.55"/>
+    <text x="326" y="99" text-anchor="middle" fill="#e6edf3">OOP &amp; File Handling</text>
+  </g>
+
+  <!-- Card 2 -->
+  <rect x="460" y="8" width="430" height="115" rx="12" fill="#09101f" stroke="#ffc94a" stroke-opacity="0.35" stroke-width="1.4">
+    <animate attributeName="stroke-opacity" values="0.25;0.75;0.25" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="480" cy="27" r="5" fill="#ffc94a">
+    <animate attributeName="r" values="4;6;4" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="494" y="32" font-family="'Segoe UI', Sans-Serif" font-size="14" font-weight="700" fill="#ffffff">Databases &amp; Spreadsheet Analytics</text>
+  <g font-family="'Segoe UI', Sans-Serif" font-size="12" font-weight="600">
+    <rect x="476" y="48" width="64" height="26" rx="6" fill="#1c1917" stroke="#ffc94a" stroke-opacity="0.55"/>
+    <text x="508" y="65" text-anchor="middle" fill="#ffc94a">SQL</text>
+
+    <rect x="548" y="48" width="112" height="26" rx="6" fill="#1c1917" stroke="#ffc94a" stroke-opacity="0.55"/>
+    <text x="604" y="65" text-anchor="middle" fill="#e6edf3">Microsoft Excel</text>
+
+    <rect x="668" y="48" width="126" height="26" rx="6" fill="#1c1917" stroke="#ffc94a" stroke-opacity="0.55"/>
+    <text x="731" y="65" text-anchor="middle" fill="#e6edf3">Pivot &amp; Dashboards</text>
+
+    <rect x="476" y="82" width="128" height="26" rx="6" fill="#1c1917" stroke="#ffc94a" stroke-opacity="0.55"/>
+    <text x="540" y="99" text-anchor="middle" fill="#e6edf3">Data Visualization</text>
+
+    <rect x="612" y="82" width="145" height="26" rx="6" fill="#1c1917" stroke="#ffc94a" stroke-opacity="0.55"/>
+    <text x="684" y="99" text-anchor="middle" fill="#e6edf3">Statistical Summaries</text>
+  </g>
+
+  <!-- Card 3 -->
+  <rect x="10" y="137" width="430" height="115" rx="12" fill="#09101f" stroke="#6fb7ff" stroke-opacity="0.35" stroke-width="1.4">
+    <animate attributeName="stroke-opacity" values="0.25;0.75;0.25" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="30" cy="156" r="5" fill="#6fb7ff">
+    <animate attributeName="r" values="4;6;4" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="161" font-family="'Segoe UI', Sans-Serif" font-size="14" font-weight="700" fill="#ffffff">Web Development Foundations</text>
+  <g font-family="'Segoe UI', Sans-Serif" font-size="12" font-weight="600">
+    <rect x="26" y="177" width="76" height="26" rx="6" fill="#101d36" stroke="#6fb7ff" stroke-opacity="0.55"/>
+    <text x="64" y="194" text-anchor="middle" fill="#6fb7ff">HTML5</text>
+
+    <rect x="110" y="177" width="70" height="26" rx="6" fill="#101d36" stroke="#6fb7ff" stroke-opacity="0.55"/>
+    <text x="145" y="194" text-anchor="middle" fill="#6fb7ff">CSS3</text>
+
+    <rect x="188" y="177" width="96" height="26" rx="6" fill="#101d36" stroke="#6fb7ff" stroke-opacity="0.55"/>
+    <text x="236" y="194" text-anchor="middle" fill="#ffc94a">JavaScript</text>
+
+    <rect x="26" y="211" width="150" height="26" rx="6" fill="#101d36" stroke="#6fb7ff" stroke-opacity="0.55"/>
+    <text x="101" y="228" text-anchor="middle" fill="#e6edf3">Responsive Layouts</text>
+
+    <rect x="184" y="211" width="142" height="26" rx="6" fill="#101d36" stroke="#6fb7ff" stroke-opacity="0.55"/>
+    <text x="255" y="228" text-anchor="middle" fill="#e6edf3">DOM Manipulation</text>
+  </g>
+
+  <!-- Card 4 -->
+  <rect x="460" y="137" width="430" height="115" rx="12" fill="#09101f" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1.4">
+    <animate attributeName="stroke-opacity" values="0.25;0.75;0.25" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="480" cy="156" r="5" fill="#a78bfa">
+    <animate attributeName="r" values="4;6;4" dur="2.3s" repeatCount="indefinite"/>
+  </circle>
+  <text x="494" y="161" font-family="'Segoe UI', Sans-Serif" font-size="14" font-weight="700" fill="#ffffff">Environment &amp; Developer Tools</text>
+  <g font-family="'Segoe UI', Sans-Serif" font-size="12" font-weight="600">
+    <rect x="476" y="177" width="132" height="26" rx="6" fill="#17132b" stroke="#a78bfa" stroke-opacity="0.55"/>
+    <text x="542" y="194" text-anchor="middle" fill="#c4b5fd">Jupyter Notebook</text>
+
+    <rect x="616" y="177" width="88" height="26" rx="6" fill="#17132b" stroke="#a78bfa" stroke-opacity="0.55"/>
+    <text x="660" y="194" text-anchor="middle" fill="#e6edf3">VS Code</text>
+
+    <rect x="712" y="177" width="106" height="26" rx="6" fill="#17132b" stroke="#a78bfa" stroke-opacity="0.55"/>
+    <text x="765" y="194" text-anchor="middle" fill="#e6edf3">Git &amp; GitHub</text>
+
+    <rect x="476" y="211" width="142" height="26" rx="6" fill="#17132b" stroke="#a78bfa" stroke-opacity="0.55"/>
+    <text x="547" y="228" text-anchor="middle" fill="#e6edf3">Modular Scripting</text>
+
+    <rect x="626" y="211" width="136" height="26" rx="6" fill="#17132b" stroke="#a78bfa" stroke-opacity="0.55"/>
+    <text x="694" y="228" text-anchor="middle" fill="#e6edf3">Problem Solving</text>
+  </g>
+</svg>

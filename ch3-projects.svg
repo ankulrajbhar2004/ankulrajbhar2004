@@ -1,0 +1,16 @@
+<svg width="900" height="58" viewBox="0 0 900 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <line x1="10" y1="29" x2="285" y2="29" stroke="#1e2d4a" stroke-width="1.5"/>
+  <circle cx="10" cy="29" r="3" fill="#6fb7ff">
+    <animate attributeName="cx" values="10;285;10" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="300" y="11" width="300" height="36" rx="18" fill="#0a1222" stroke="#6fb7ff" stroke-width="1.4">
+    <animate attributeName="stroke-opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="450" y="34" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="700" fill="#e6edf3" letter-spacing="1.5">
+    <tspan fill="#6fb7ff">CHAPTER 03</tspan>  •  FEATURED PROJECTS
+  </text>
+  <line x1="615" y1="29" x2="890" y2="29" stroke="#1e2d4a" stroke-width="1.5"/>
+  <circle cx="890" cy="29" r="3" fill="#6fb7ff">
+    <animate attributeName="cx" values="890;615;890" dur="4s" repeatCount="indefinite"/>
+  </circle>
+</svg>

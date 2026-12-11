@@ -1,0 +1,10 @@
+<svg width="300" height="48" viewBox="0 0 300 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="296" height="44" rx="22" fill="#0c162b" stroke="#6fb7ff" stroke-width="1.6">
+    <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="142" y="29" text-anchor="middle" font-family="'Segoe UI', Sans-Serif" font-size="13.5" font-weight="700" fill="#ffffff" letter-spacing="0.8">View All Repositories</text>
+  <text x="236" y="29" text-anchor="middle" font-family="'Segoe UI', Sans-Serif" font-size="14" font-weight="800" fill="#6fb7ff">
+    →
+    <animateTransform attributeName="transform" type="translate" values="0,0; 5,0; 0,0" dur="1.6s" repeatCount="indefinite"/>
+  </text>
+</svg>

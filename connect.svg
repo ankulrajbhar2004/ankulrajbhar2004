@@ -1,0 +1,15 @@
+<svg width="900" height="118" viewBox="0 0 900 118" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="6" width="880" height="106" rx="14" fill="#09101f" stroke="#43e0d2" stroke-opacity="0.4" stroke-width="1.5">
+    <animate attributeName="stroke-opacity" values="0.25;0.75;0.25" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="42" cy="30" r="4" fill="#43e0d2">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="858" cy="30" r="4" fill="#ffc94a">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="450" y="47" text-anchor="middle" font-family="'Segoe UI', Sans-Serif" font-size="20" font-weight="800" fill="#ffffff">Let's Connect &amp; Collaborate</text>
+  <text x="450" y="76" text-anchor="middle" font-family="'Segoe UI', Sans-Serif" font-size="13.5" fill="#9fb0c7">
+    Exploring Data Science, Python analytics, or interesting datasets? Feel free to check out my repositories and connect!
+  </text>
+</svg>

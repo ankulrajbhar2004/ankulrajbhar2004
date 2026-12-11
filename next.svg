@@ -1,0 +1,45 @@
+<svg width="900" height="175" viewBox="0 0 900 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="6" width="880" height="163" rx="14" fill="#09101f" stroke="#1e2d4a" stroke-width="1.5"/>
+  
+  <text x="36" y="40" font-family="'Segoe UI', Sans-Serif" font-size="17" font-weight="700" fill="#43e0d2">Current Roadmap &amp; Learning Focus</text>
+
+  <!-- Roadmap Card 1 -->
+  <rect x="36" y="56" width="198" height="64" rx="10" fill="#0e182d" stroke="#24385c"/>
+  <text x="50" y="78" font-family="'Segoe UI', Sans-Serif" font-size="13" font-weight="700" fill="#ffffff">Statistical Modeling</text>
+  <text x="50" y="95" font-family="'Segoe UI', Sans-Serif" font-size="11" fill="#8b949e">Probability &amp; Hypothesis</text>
+  <rect x="50" y="106" width="170" height="4" rx="2" fill="#182640"/>
+  <rect x="50" y="106" width="120" height="4" rx="2" fill="#43e0d2">
+    <animate attributeName="width" values="85;140;85" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Roadmap Card 2 -->
+  <rect x="248" y="56" width="198" height="64" rx="10" fill="#0e182d" stroke="#24385c"/>
+  <text x="262" y="78" font-family="'Segoe UI', Sans-Serif" font-size="13" font-weight="700" fill="#ffc94a">Machine Learning</text>
+  <text x="262" y="95" font-family="'Segoe UI', Sans-Serif" font-size="11" fill="#8b949e">Supervised &amp; Unsupervised</text>
+  <rect x="262" y="106" width="170" height="4" rx="2" fill="#182640"/>
+  <rect x="262" y="106" width="105" height="4" rx="2" fill="#ffc94a">
+    <animate attributeName="width" values="75;130;75" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Roadmap Card 3 -->
+  <rect x="460" y="56" width="198" height="64" rx="10" fill="#0e182d" stroke="#24385c"/>
+  <text x="474" y="78" font-family="'Segoe UI', Sans-Serif" font-size="13" font-weight="700" fill="#6fb7ff">Advanced SQL &amp; BI</text>
+  <text x="474" y="95" font-family="'Segoe UI', Sans-Serif" font-size="11" fill="#8b949e">Query Optimization &amp; KPIs</text>
+  <rect x="474" y="106" width="170" height="4" rx="2" fill="#182640"/>
+  <rect x="474" y="106" width="130" height="4" rx="2" fill="#6fb7ff">
+    <animate attributeName="width" values="100;150;100" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Roadmap Card 4 -->
+  <rect x="672" y="56" width="192" height="64" rx="10" fill="#0e182d" stroke="#24385c"/>
+  <text x="686" y="78" font-family="'Segoe UI', Sans-Serif" font-size="13" font-weight="700" fill="#a78bfa">End-to-End Projects</text>
+  <text x="686" y="95" font-family="'Segoe UI', Sans-Serif" font-size="11" fill="#8b949e">Real-World Datasets</text>
+  <rect x="686" y="106" width="164" height="4" rx="2" fill="#182640"/>
+  <rect x="686" y="106" width="115" height="4" rx="2" fill="#a78bfa">
+    <animate attributeName="width" values="85;140;85" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="450" y="149" text-anchor="middle" font-family="'Courier New', monospace" font-size="12.5" font-weight="700" fill="#ffc94a">
+    Learn deeply. Analyze critically. Build consistently.
+  </text>
+</svg>
